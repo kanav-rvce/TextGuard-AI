@@ -9,7 +9,17 @@
 
 Comparing every phrase of one document against every phrase of another gets expensive as documents grow. TextGuard-AI hashes overlapping word groups, keeps a small set of fingerprints for the source document, and looks up the suspect document against them. The app is labelled **TextGuard Ultra** in the UI.
 
-**Contents:** [Features](#features) · [How it works](#how-it-works) · [Data structures](#data-structures-and-complexity) · [Getting started](#getting-started) · [Examples](#example-results) · [Limitations](#limitations)
+**Contents:** [Screenshots](#screenshots) · [Features](#features) · [How it works](#how-it-works) · [Data structures](#data-structures-and-complexity) · [Getting started](#getting-started) · [Examples](#example-results) · [Limitations](#limitations)
+
+## Screenshots
+
+**Input:** the source and suspect documents, with detection settings in the sidebar.
+
+![Input screen with source and suspect text](docs/screenshots/01-input.png)
+
+**Report:** scores, top repeated matches and the verdict for the texts above.
+
+![Report showing scores, top five matches and a critical verdict](docs/screenshots/02-results.png)
 
 ## Features
 
@@ -113,6 +123,8 @@ The third row shows the main weakness: rewording is not caught.
 TextGuard-AI/
 ├── textguard_app.py    # Detection engine, style helpers and Streamlit UI
 ├── requirements.txt    # Python dependencies
+├── .streamlit/         # Theme configuration
+├── docs/screenshots/   # Images used in this README
 └── README.md
 ```
 
